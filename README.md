@@ -2,7 +2,8 @@
 
 > **Operations & Process Automation Case Study** — Replacing manual card chasing, exposed payment spreadsheets, and delayed reconciliations with gated onboarding, automated decline recovery, and PCI-compliant gateway tokenization.
 
-[Subscription Billing & Self-Service Portal Automation Case Study (1).pdf](https://github.com/user-attachments/files/36900430/Subscription.Billing.Self-Service.Portal.Automation.Case.Study.1.pdf)
+[Subscription Billing & Self-Service Portal Automation Case Study.pdf](https://github.com/user-attachments/files/36900573/Subscription.Billing.Self-Service.Portal.Automation.Case.Study.pdf)
+
 
 
 ---
