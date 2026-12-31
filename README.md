@@ -60,6 +60,8 @@ Giving end-users direct visibility into their billing status reduced inbound sup
 | **Decline Recovery** | 96-charge audit revealed 48% recoverable on retry and 31% already paid but un-reconciled. | Automated Day +3 retry, pre-4:00 PM PT fraud approval script, and daily settlement sync. |
 | **Data Security** | Sensitive card/ACH details exposed across emails and shared folders; manual invoice uploads. | Direct PCI-compliant gateway tokenization + automated self-service PDF invoicing. |
 | **Offboarding** | Post-exit billing errors and lost visibility on unpaid balances if users returned. | Immediate stop on recurring charges while retaining open balances in an isolated ledger. |
+<img width="2688" height="1512" alt="Gemini_Generated_Image (29)" src="https://github.com/user-attachments/assets/97f8ad1e-1e92-49ff-b9bc-b192704da734" />
+
 
 ---
 
